@@ -1,0 +1,427 @@
+{
+ "format": "daje-topics",
+ "version": 1,
+ "topics": {
+  "sono-sto": {
+   "it": "Sono o sto?",
+   "short": "Essere = who or what you are, and most states. Stare = health, staying put, and actions in progress.",
+   "points": [
+    "Essere: identity, origin, qualities, moods and location. Sono stanco. Sono a casa. Sono in ritardo.",
+    "Stare: how you are doing (Sto bene), staying (Sto a casa stasera), and stare + gerund (Sto cucinando).",
+    "In parts of southern Italy stare is used more widely. Standard Italian follows the split above."
+   ],
+   "examples": [
+    "Sono felice. = I’m happy.",
+    "Sto bene. = I’m well.",
+    "Sto lavorando. = I’m working right now."
+   ]
+  },
+  "sapere-conoscere": {
+   "it": "Sapere o conoscere?",
+   "short": "Sapere = facts and skills. Conoscere = people, places and things you are familiar with.",
+   "points": [
+    "Use sapere before another verb or a clause: So nuotare. So dove abita.",
+    "Use conoscere with a direct object: Conosco Roma. Conosco tua sorella.",
+    "The past changes the meaning: ho saputo = I found out, ho conosciuto = I met for the first time."
+   ],
+   "examples": [
+    "Sai che ore sono?",
+    "Conosci questo posto?"
+   ]
+  },
+  "andare-venire": {
+   "it": "Andare o venire?",
+   "short": "Venire moves toward the speaker or the listener. Andare moves anywhere else.",
+   "points": [
+    "English and Italian mostly agree: “I’m coming!” is Arrivo! or Vengo!",
+    "Joining the listener also takes venire: Vengo con te. Vengo alla tua festa.",
+    "Going to a third place without them: Vado al mercato."
+   ],
+   "examples": [
+    "Vieni con noi?",
+    "Vado da Marco."
+   ]
+  },
+  "ausiliari": {
+   "it": "Essere o avere al passato?",
+   "short": "Most verbs use avere. Movement, change and all reflexive verbs use essere.",
+   "points": [
+    "Avere: any verb with a direct object. Ho mangiato la pizza.",
+    "Essere: andare, venire, partire, arrivare, uscire, nascere, restare, piacere and all reflexives.",
+    "With essere the participle agrees with the subject: Maria è partita. I ragazzi sono partiti.",
+    "Some verbs take both: Ho finito il lavoro, but Il film è finito."
+   ],
+   "examples": [
+    "Sono andato al mare.",
+    "Ho visto un film.",
+    "Ci siamo divertiti."
+   ]
+  },
+  "passato-imperfetto": {
+   "it": "Passato prossimo o imperfetto?",
+   "short": "Passato prossimo: completed events. Imperfetto: background, habits and descriptions.",
+   "points": [
+    "Ask “what happened?” → passato prossimo. Ask “what was it like?” or “what used to happen?” → imperfetto.",
+    "Clue words for the imperfetto: di solito, sempre, ogni estate, mentre, da bambino.",
+    "Clue words for the passato prossimo: ieri, una volta, all’improvviso, poi.",
+    "They often work together: Mentre dormivo, ha suonato il telefono."
+   ],
+   "examples": [
+    "Era tardi e pioveva. Ho preso un taxi."
+   ]
+  },
+  "plurali": {
+   "it": "Genere e plurale",
+   "short": "Adjectives, articles and nouns all agree in gender and number.",
+   "points": [
+    "-o → -i (libro, libri). -a → -e (casa, case). -e → -i for both genders (chiave, chiavi).",
+    "Words with a final accent or consonant do not change: i caffè, i film.",
+    "Adjectives in -e have only two forms: felice, felici.",
+    "Watch for exceptions: la mano, le mani; l’uovo, le uova; il problema, i problemi."
+   ],
+   "examples": [
+    "le strade strette",
+    "i vestiti belli"
+   ]
+  },
+  "articoli": {
+   "it": "Articoli",
+   "short": "The article depends on gender, number and the first sound of the next word.",
+   "points": [
+    "Masculine: il / i before most consonants; lo / gli before s + consonant, z, gn, ps, y; l’ / gli before vowels.",
+    "Feminine: la / le; l’ before a vowel in the singular.",
+    "Indefinite: un, uno (like lo), una, un’ (feminine before a vowel).",
+    "No article with singular family members: mia madre. But: i miei fratelli, la mia sorellina, il loro padre."
+   ],
+   "examples": [
+    "lo zaino, gli zaini",
+    "un amico, un’amica"
+   ]
+  },
+  "preposizioni": {
+   "it": "Preposizioni",
+   "short": "Small words, big habits. Learn them together with the verb or noun.",
+   "points": [
+    "Cities: a Roma. Countries: in Italia. People’s places: dal medico, da Luca.",
+    "di, a, da, in, su combine with the article: del, al, dal, nel, sul, and so on.",
+    "Verb patterns: pensare a, avere bisogno di, smettere di, cominciare a, provare a, cercare di.",
+    "Time: tra dieci minuti (from now), in dieci minuti (duration), entro venerdì (deadline)."
+   ],
+   "examples": [
+    "sul tavolo",
+    "dal medico",
+    "entro stasera"
+   ]
+  },
+  "pronomi": {
+   "it": "Pronomi diretti e indiretti",
+   "short": "Direct = who or what (lo, la, li, le). Indirect = to whom (gli, le).",
+   "points": [
+    "They go before a conjugated verb: Lo vedo. Le parlo.",
+    "They attach to infinitives, gerunds and informal commands: vederlo, dimmi.",
+    "Two together: mi, ti, ci, vi become me, te, ce, ve: Te lo mando. Gli / le + lo = glielo.",
+    "With lo, la, li, le before avere, the participle agrees: Le ho viste."
+   ],
+   "examples": [
+    "Gli ho scritto. = I wrote to him.",
+    "Me lo dai? = Will you give it to me?"
+   ]
+  },
+  "riflessivi": {
+   "it": "Verbi riflessivi",
+   "short": "Mi, ti, si, ci, vi, si. The action comes back to the subject.",
+   "points": [
+    "Mi sveglio, ti svegli, si sveglia, ci svegliamo, vi svegliate, si svegliano.",
+    "In the past they always take essere: Mi sono svegliato / svegliata.",
+    "The plural can also mean “each other”: Ci vediamo domani."
+   ],
+   "examples": [
+    "Mi alleno ogni giorno.",
+    "Ci siamo conosciuti a Napoli."
+   ]
+  },
+  "ci-ne": {
+   "it": "Ci e ne",
+   "short": "Ci = there, or a / in / su + something. Ne = of it, about it, some of them.",
+   "points": [
+    "Place: Vai a Roma? Sì, ci vado domani.",
+    "With verbs that take a: Ci penso io. Non ci credo.",
+    "Quantity: Quanti ne vuoi? Ne prendo due.",
+    "With verbs that take di: Ne parliamo dopo.",
+    "Fixed verbs: volerci (to take time), metterci, farcela, cavarsela."
+   ],
+   "examples": [
+    "Ci vuole un’ora.",
+    "Ne ho tre."
+   ]
+  },
+  "piacere": {
+   "it": "Mi piace",
+   "short": "Think “it is pleasing to me”. The thing you like is the subject.",
+   "points": [
+    "One thing or an action: mi piace. Several things: mi piacciono.",
+    "Use an indirect pronoun or a + person: Le piace. A Marco piace.",
+    "The past takes essere and agrees with the thing liked: Mi sono piaciute le foto.",
+    "Similar verbs: mancare (Mi manchi), servire (Mi serve), bastare (Mi basta)."
+   ],
+   "examples": [
+    "Mi piace nuotare.",
+    "Ti piacciono le olive?"
+   ]
+  },
+  "condizionale": {
+   "it": "Condizionale",
+   "short": "Would, could, should. Also the polite way to ask.",
+   "points": [
+    "Polite: Vorrei… Potresti…? Mi piacerebbe…",
+    "Advice: Dovresti… Al posto tuo…",
+    "If I had…, I would…: Se avessi tempo, verrei. Never put the conditional right after “se”.",
+    "Would have: avrei fatto, sarei andato."
+   ],
+   "examples": [
+    "Vorrei un tavolo per due.",
+    "Se potessi, partirei domani."
+   ]
+  },
+  "congiuntivo": {
+   "it": "Congiuntivo",
+   "short": "The mood of opinions, hopes, doubts and emotions, usually after “che”.",
+   "points": [
+    "Triggers: penso che, credo che, spero che, voglio che, è importante che, prima che, benché, sebbene.",
+    "Not after: secondo me, so che, anche se, perché (because).",
+    "Same subject? Use di + infinitive: Penso di partire, not “penso che io parta”.",
+    "After a past or conditional main verb, use the imperfetto congiuntivo: Vorrei che tu venissi.",
+    "In casual speech many Italians use the indicative. It is widely understood, but the subjunctive sounds more careful."
+   ],
+   "examples": [
+    "Penso che sia tardi.",
+    "Spero che tu stia bene."
+   ]
+  },
+  "formale": {
+   "it": "Tu o Lei?",
+   "short": "Lei + third-person verb with strangers, clients and older people. Tu with friends and peers.",
+   "points": [
+    "Scusa (tu) / Scusi (Lei). Puoi (tu) / Può (Lei).",
+    "Pronouns: La chiamo domani. Le mando il preventivo.",
+    "Formal commands: Mi dica. Si accomodi. Senta.",
+    "To switch to tu: Possiamo darci del tu?"
+   ],
+   "examples": [
+    "Come sta, signora?",
+    "Scusi, può aiutarmi?"
+   ]
+  },
+  "ordine": {
+   "it": "Ordine delle parole",
+   "short": "More flexible than English. New or important information tends to go last.",
+   "points": [
+    "Subject pronouns are usually dropped: Vado, not Io vado.",
+    "Put the subject last to stress it: Pago io! Hai ragione tu.",
+    "Object pronouns go before the verb: Lo so.",
+    "Most adjectives follow the noun: una giacca blu. Common ones like bello and buono often come first."
+   ],
+   "examples": [
+    "È arrivata Maria.",
+    "Ci penso io."
+   ]
+  },
+  "presente-da": {
+   "it": "Da quanto tempo…",
+   "short": "For something still going on, use the present + da.",
+   "points": [
+    "Studio italiano da due anni = I’ve been studying for two years (and still am).",
+    "A finished period uses the passato prossimo + per: Ho vissuto a Roma per due anni.",
+    "Also: È da un’ora che aspetto."
+   ],
+   "examples": [
+    "Ti aspetto da mezz’ora!"
+   ]
+  },
+  "presente-futuro": {
+   "it": "Parlare del futuro",
+   "short": "The present is enough for most plans. The future adds promise, prediction or probability.",
+   "points": [
+    "Planned: Domani parto.",
+    "Prediction or promise: Vedrai, andrà bene. Ti chiamerò.",
+    "Guessing about now: Sarà stanco = he must be tired."
+   ],
+   "examples": [
+    "Stasera esco.",
+    "Un giorno vivrò al mare."
+   ]
+  },
+  "domande": {
+   "it": "Fare domande",
+   "short": "Same word order as a statement, with rising intonation.",
+   "points": [
+    "Hai fame? No “do” or “does”.",
+    "Prepositions go first: Con chi esci? Di dove sei?",
+    "Qual è has no apostrophe.",
+    "What = che, che cosa or cosa. All three are correct."
+   ],
+   "examples": [
+    "A che ora parte?",
+    "Da dove vieni?"
+   ]
+  },
+  "negazione": {
+   "it": "Negazione",
+   "short": "Non goes before the verb, and double negatives are correct.",
+   "points": [
+    "Non ho visto nessuno. Non mangio niente. Non esco mai.",
+    "Pronouns sit between non and the verb: Non lo so.",
+    "If nessuno or niente comes first, drop non: Nessuno risponde."
+   ],
+   "examples": [
+    "Non c’è nessun problema."
+   ]
+  },
+  "fare": {
+   "it": "Fare",
+   "short": "The Swiss-army verb: weather, jobs, breakfast, photos, questions.",
+   "points": [
+    "Fa caldo. Fa freddo. Faccio colazione. Faccio una foto. Faccio una domanda.",
+    "Fare + infinitive = to make or have someone do something: Mi fai ridere.",
+    "Past participle: fatto."
+   ],
+   "examples": [
+    "Fai una pausa?"
+   ]
+  },
+  "presente": {
+   "it": "Presente",
+   "short": "One present tense covers “I work” and “I’m working”.",
+   "points": [
+    "Lavoro = I work or I’m working.",
+    "Use sto + gerund only to stress right now: Sto lavorando.",
+    "Endings: -o, -i, -a / -e, -iamo, -ate / -ete / -ite, -ano / -ono."
+   ],
+   "examples": [
+    "Cosa fai stasera?"
+   ]
+  },
+  "modali": {
+   "it": "Potere, volere, dovere, riuscire",
+   "short": "Can, want, must. And riuscire for managing to do something.",
+   "points": [
+    "Posso = I’m allowed or it’s possible. So = I know how. Riesco = I manage to.",
+    "They are followed directly by an infinitive: Devo andare.",
+    "Pronouns can go before or after: Lo devo fare / Devo farlo."
+   ],
+   "examples": [
+    "Non riesco a dormire.",
+    "Puoi ripetere?"
+   ]
+  },
+  "imperativo": {
+   "it": "Imperativo",
+   "short": "Commands, recipes and encouragement.",
+   "points": [
+    "Tu: parla!, prendi!, senti!, finisci! Irregular: va’, fa’, da’, sta’, di’, abbi, sii.",
+    "Negative tu: non + infinitive. Non preoccuparti!",
+    "Lei: parli, prenda, senta. Negative: non parli.",
+    "Pronouns attach to informal commands: dimmi, fammi, aspettami."
+   ],
+   "examples": [
+    "Dammi un minuto.",
+    "Non correre!"
+   ]
+  },
+  "trapassato": {
+   "it": "Trapassato prossimo",
+   "short": "The past before the past: had + done.",
+   "points": [
+    "Imperfetto of avere or essere + participle: avevo mangiato, ero partito.",
+    "Often with già, appena, non ancora."
+   ],
+   "examples": [
+    "Ero stanco perché avevo dormito poco."
+   ]
+  },
+  "avverbi": {
+   "it": "Buono, bene, migliore, meglio",
+   "short": "Adjectives describe nouns. Adverbs describe verbs.",
+   "points": [
+    "Buono / migliore go with nouns: un buon vino, un vino migliore.",
+    "Bene / meglio go with verbs: canta bene, canta meglio.",
+    "Many adverbs end in -mente: lentamente, facilmente."
+   ],
+   "examples": [
+    "Oggi sto meglio."
+   ]
+  },
+  "comparativi": {
+   "it": "Più di, più che",
+   "short": "Di before nouns, names and pronouns. Che between two qualities, verbs or phrases.",
+   "points": [
+    "Anna è più alta di me.",
+    "È più bello che comodo. Mi piace più nuotare che correre.",
+    "As … as: (così) … come, (tanto) … quanto."
+   ],
+   "examples": [
+    "Meglio tardi che mai."
+   ]
+  },
+  "relativi": {
+   "it": "Che, cui, chi",
+   "short": "Che = that / who / which. Cui after a preposition. Chi = whoever.",
+   "points": [
+    "Il libro che leggo. La persona con cui lavoro.",
+    "You can never leave out che: “the book I read” = il libro che ho letto.",
+    "Il quale / la quale are more formal alternatives."
+   ],
+   "examples": [
+    "La ragazza di cui ti parlavo."
+   ]
+  },
+  "si-impersonale": {
+   "it": "Si impersonale",
+   "short": "People, one, you in general.",
+   "points": [
+    "Singular: Qui si mangia bene. Plural with a plural noun: Si vendono case.",
+    "With reflexive verbs it becomes ci si: Ci si diverte.",
+    "Common on signs: Si prega di non fumare."
+   ],
+   "examples": [
+    "Come si dice?"
+   ]
+  },
+  "infinito": {
+   "it": "Infinito",
+   "short": "The dictionary form does a lot of work after prepositions.",
+   "points": [
+    "Prima di uscire. Senza parlare. Per capire.",
+    "After dopo use the past infinitive: dopo aver mangiato, dopo essere usciti.",
+    "As a noun: Viaggiare fa bene."
+   ],
+   "examples": [
+    "Dopo aver cenato, siamo usciti."
+   ]
+  },
+  "gerundio": {
+   "it": "Gerundio",
+   "short": "-ando, -endo: while doing, by doing.",
+   "points": [
+    "Trovo idee camminando = I find ideas while walking.",
+    "The subject is normally the same as in the main clause.",
+    "Pur + gerund = although: Pur essendo tardi…",
+    "Not used as a noun: “Swimming is fun” = Nuotare è divertente."
+   ],
+   "examples": [
+    "Sbagliando s’impara."
+   ]
+  },
+  "verbi": {
+   "it": "Coniugazioni",
+   "short": "Learn the form inside a sentence you would really say.",
+   "points": [
+    "The ending tells you who, so the pronoun is usually dropped.",
+    "The 20 most common irregular verbs cover a huge share of everyday speech."
+   ],
+   "examples": [
+    "Vengo anch’io!"
+   ]
+  }
+ }
+}

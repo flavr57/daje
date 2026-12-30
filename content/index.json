@@ -1,0 +1,163 @@
+{
+ "format": "daje-index",
+ "version": 1,
+ "packs": [
+  {
+   "id": "espressioni",
+   "file": "espressioni.json"
+  },
+  {
+   "id": "vocabolario",
+   "file": "vocabolario.json"
+  },
+  {
+   "id": "frasi",
+   "file": "frasi.json"
+  },
+  {
+   "id": "grammatica",
+   "file": "grammatica.json"
+  },
+  {
+   "id": "verbi",
+   "file": "verbi.json"
+  },
+  {
+   "id": "parlare",
+   "file": "parlare.json"
+  }
+ ],
+ "topics": "topics.json",
+ "categories": [
+  {
+   "id": "saluti",
+   "it": "Saluti e presentazioni",
+   "en": "Greetings and introductions"
+  },
+  {
+   "id": "conv",
+   "it": "Conversazione",
+   "en": "Everyday conversation"
+  },
+  {
+   "id": "espressioni",
+   "it": "Espressioni comuni",
+   "en": "Common expressions"
+  },
+  {
+   "id": "famiglia",
+   "it": "Famiglia e relazioni",
+   "en": "Family and relationships"
+  },
+  {
+   "id": "cucina",
+   "it": "Cibo e cucina",
+   "en": "Food and cooking"
+  },
+  {
+   "id": "ristorante",
+   "it": "Ristoranti e bar",
+   "en": "Restaurants and cafés"
+  },
+  {
+   "id": "mare",
+   "it": "Surf e oceano",
+   "en": "Surfing and the ocean"
+  },
+  {
+   "id": "meteo",
+   "it": "Il tempo",
+   "en": "Weather"
+  },
+  {
+   "id": "viaggi",
+   "it": "Viaggi e trasporti",
+   "en": "Travel and transportation"
+  },
+  {
+   "id": "shopping",
+   "it": "Shopping",
+   "en": "Shopping"
+  },
+  {
+   "id": "lavoro",
+   "it": "Lavoro e affari",
+   "en": "Work and business"
+  },
+  {
+   "id": "moda",
+   "it": "Moda e design",
+   "en": "Fashion and design"
+  },
+  {
+   "id": "creativita",
+   "it": "Creatività e fotografia",
+   "en": "Creative activities"
+  },
+  {
+   "id": "tech",
+   "it": "Tecnologia e IA",
+   "en": "Technology and AI"
+  },
+  {
+   "id": "musica",
+   "it": "Musica",
+   "en": "Music"
+  },
+  {
+   "id": "fitness",
+   "it": "Fitness",
+   "en": "Fitness"
+  },
+  {
+   "id": "tempo",
+   "it": "Orari e abitudini",
+   "en": "Time and scheduling"
+  },
+  {
+   "id": "emozioni",
+   "it": "Emozioni",
+   "en": "Emotions"
+  },
+  {
+   "id": "cultura",
+   "it": "Cultura italiana",
+   "en": "Italian culture"
+  },
+  {
+   "id": "ieri",
+   "it": "Parlare di ieri",
+   "en": "Talking about yesterday"
+  },
+  {
+   "id": "domani",
+   "it": "Parlare di domani",
+   "en": "Talking about tomorrow"
+  },
+  {
+   "id": "domande",
+   "it": "Fare domande",
+   "en": "Asking questions"
+  },
+  {
+   "id": "storie",
+   "it": "Raccontare storie",
+   "en": "Telling stories"
+  },
+  {
+   "id": "preferenze",
+   "it": "Preferenze",
+   "en": "Expressing preferences"
+  },
+  {
+   "id": "piani",
+   "it": "Fare piani",
+   "en": "Making plans"
+  },
+  {
+   "id": "accordo",
+   "it": "Essere d’accordo o no",
+   "en": "Agreeing and disagreeing"
+  }
+ ]
+}
