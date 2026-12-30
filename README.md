@@ -2,6 +2,8 @@
 
 **Un po' di italiano, ogni giorno.** A small Italian-practice game you can play for 15 seconds or 15 minutes. No account, ads, subscription, server or tracking. It runs from ordinary static files and works offline.
 
+**Play: https://flavr57.github.io/daje/**
+
 - [Put it online](#1-put-it-online)
 - [Install it on an iPhone](#2-install-it-on-an-iphone)
 - [Check that it works offline](#3-check-that-it-works-offline)
@@ -72,7 +74,7 @@ Spoken Italian uses the voices on your device. Speech recognition, which is off 
 node tools/build.mjs
 ```
 
-3. Upload the changed files to the same place. **Always include `sw.js`**: it is how phones notice an update.
+3. Upload the changed files to the same place (`git add -A`, `git commit -m "Update"`, `git push`). **Always include `sw.js`**: it is how phones notice an update.
 4. Next time the app opens online, it shows **Nuova versione pronta · Aggiorna**. Tap it. If you are in the middle of a game, it waits until you leave. Progress is kept.
 
 ## 5. Back up and move progress
@@ -117,7 +119,9 @@ Last run 30 December 2026. Everything below passed.
 
 **On screen, iPhone Duo simulator (iOS 27.3):** matching, building, typing with the keyboard, a missed answer returning, leaving and resuming, updating, folding and unfolding, Add to Home Screen, full-screen launch, offline start, play and saving after a forced close, and moving progress from Safari into the Home Screen app.
 
-**Not tested:** a physical iPhone, how the Italian voice sounds, vibration, live speech recognition, and a real GitHub or Cloudflare address.
+**Live address (GitHub Pages):** all app files match this folder; play, saving, and offline play after a reload work; no other site is contacted.
+
+**Not tested:** a physical iPhone, how the Italian voice sounds, vibration, live speech recognition, and Cloudflare hosting.
 
 ## 8. Known limitations
 
