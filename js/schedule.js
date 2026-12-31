@@ -108,7 +108,7 @@ function soundAlikes(item, all, rnd) {
 function board(st, ctx, mode) {
   const { rnd } = ctx, p = st.profile, { t } = target(st, 'abbina'), acc = p.skills.vocab.recent.slice(-10);
   let n = 4 + (t >= 2.6) + (t >= 3.9); if (acc.length >= 6 && acc.filter(x => x >= 0.6).length / acc.length < 0.65) n--;
-  if (ctx.first) n = 4; if (ctx.short) n = Math.min(n, 5);
+  if (ctx.first) n = 4; n = Math.min(n, ctx.short ? 4 : 5);
   let variant = 'en';
   if (t >= 3.8 && rnd() < 0.5) variant = 'syn'; else if (t <= 3.2 && !ctx.filter && rnd() < 0.28 || ctx.variant === 'visual') variant = 'visual';
   if (ctx.variant) variant = ctx.variant;

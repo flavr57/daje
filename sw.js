@@ -1,5 +1,5 @@
 // Offline cache. VERSION is stamped by tools/build.mjs; change it by hand if you edit files without Node.
-const VERSION = 'b22292fb51';
+const VERSION = '8256184e34';
 const CACHE = 'daje-' + VERSION;
 const SHELL = ['./', 'index.html', 'styles.css', 'manifest.webmanifest', 'js/app.js', 'js/ui.js', 'js/art.js', 'js/audio.js', 'js/content.js', 'js/learn.js', 'js/play.js', 'js/schedule.js', 'js/screens.js', 'js/store.js', 'js/text.js',
   'content/index.json', 'content/rewards.json', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'];

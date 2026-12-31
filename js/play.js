@@ -33,7 +33,7 @@ function fit() {
   const v = window.visualViewport; if (!root || !v) return;
   root.style.setProperty('--vvh', Math.round(v.height) + 'px'); root.style.top = Math.round(v.offsetTop) + 'px';
   root.classList.toggle('typing', v.height < 460 && !!document.activeElement?.matches?.('.play .type-in'));
-  if (root.classList.contains('typing')) stage.scrollTop = 0; else if (!v.offsetTop && scrollY) scrollTo(0, 0);
+  if (root.classList.contains('typing')) stage.scrollTop = 0; else if (!v.offsetTop && scrollY) scrollTo(0, 0); snug();
 }
 
 export function stopPlay({ silent = false } = {}) {
@@ -85,7 +85,15 @@ function show(e) {
   const tag = s.mode === 'placement' ? `${s.step + 1}/${PLACEMENT_STEPS}` : e.retry ? say('Riprova', 'Try again') : e.tag === 'new' ? ui.lang === 'assist' ? 'Nuovo · New' : 'Nuovo' : item?.custom ? 'Personale' : e.tag === 'due' ? 'Ripasso' : null;
   const meta = h('div', { class: 'meta' }, h('span', { class: 'mode-tag' }, modeTile(e.mode), name[0]), lv && h('span', { class: 'chip' }, lv), tag && h('span', { class: 'chip soft' }, tag));
   const body = h('div', { class: 'ex ex-' + e.k + (e.kind ? ' k-' + e.kind : '') }); stage.replaceChildren(meta, body); stage.scrollTop = 0; foot.replaceChildren();
-  VIEW[e.k](body); if (!reduced()) body.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'ease-out' });
+  VIEW[e.k](body); snug(); if (!reduced()) body.animate([{ opacity: 0, transform: 'translateY(10px)' }, { opacity: 1, transform: 'none' }], { duration: 220, easing: 'ease-out' });
+}
+/** A long sentence on a small phone: tighten this one exercise, a step at a time, until it all fits. */
+function snug() {
+  stage.classList.remove('snug1', 'snug2', 'snug3');
+  if (stage.classList.contains('answered')) return;
+  stage.classList.add('measuring');   // otherwise a transition reports the old size
+  for (const c of ['snug1', 'snug2', 'snug3']) if (stage.scrollHeight > stage.clientHeight + 1) stage.classList.add(c);
+  stage.classList.remove('measuring');
 }
 const extras = (...first) => {
   const s = app.st.session;

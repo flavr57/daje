@@ -102,7 +102,7 @@ XP values, ranks, daily goals and the number of challenges before a retry (`retr
 
 ## 7. Test results
 
-Last run 30 December 2026. Everything below passed.
+Last run 31 December 2026. Everything below passed.
 
 **Automated** (`node --test`, 18 tests; `node tests/browser/run.mjs`, needs Google Chrome):
 
@@ -115,7 +115,8 @@ Last run 30 December 2026. Everything below passed.
 | Saving | Reloading in the middle of play |
 | Offline | 28 challenges with the network off |
 | Updates | New version offered and applied without losing progress |
-| Layout | Six sizes from 320×568 to 1280×800, keyboard open, side insets |
+| Layout | Six sizes from 320×568 to 1280×800, keyboard open, side insets, no text cut off in buttons |
+| Larger text | Every item in each exercise it can appear in, at four phone sizes: all fit without scrolling |
 
 **On screen, iPhone Duo simulator (iOS 27.3):** matching, building, typing with the keyboard, a missed answer returning, leaving and resuming, updating, folding and unfolding, Add to Home Screen, full-screen launch, offline start, play and saving after a forced close, and moving progress from Safari into the Home Screen app.
 
